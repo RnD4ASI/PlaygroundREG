@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Documentation</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="container">
+        <aside class="sidebar">
+            <h1>Regulations</h1>
+            <ul id="regulations-list">
+                <li><a href="#" data-regulation="aps_112">APS 112</a></li>
+                <li><a href="#" data-regulation="aps_113">APS 113</a></li>
+                <li><a href="#" data-regulation="aps_180">APS 180</a></li>
+            </ul>
+            <hr>
+            <h1>Topics</h1>
+            <ul id="topics-list"></ul>
+        </aside>
+        <main class="content">
+            <h1 id="selected-topic-title">Select a Regulation</h1>
+            <div id="regulations-content">
+                <p>Select a regulation from the sidebar to view its content.</p>
+            </div>
+        </main>
+    </div>
+    <script src="../js/docs.js"></script>
+</body>
+</html>

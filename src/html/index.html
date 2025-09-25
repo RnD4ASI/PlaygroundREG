@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>APRA Regulations</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="docs.html">Interactive Docs</a>
+    </nav>
+    <div class="container">
+        <aside class="sidebar">
+            <h1>Topics</h1>
+            <ul id="topics-list"></ul>
+        </aside>
+        <main class="content">
+            <h1 id="selected-topic-title"></h1>
+            <div id="regulations-content">
+                <p>Select a topic from the sidebar to view the regulations.</p>
+            </div>
+
+            <div class="calculator-container">
+                <h2>LVR Calculator</h2>
+                <div class="form-group">
+                    <label for="loan-amount">Loan Amount:</label>
+                    <input type="number" id="loan-amount" placeholder="e.g., 400000">
+                </div>
+                <div class="form-group">
+                    <label for="property-value">Property Value:</label>
+                    <input type="number" id="property-value" placeholder="e.g., 500000">
+                </div>
+                <button id="calculate-lvr">Calculate LVR</button>
+                <p id="lvr-result"></p>
+            </div>
+        </main>
+    </div>
+    <script src="../js/script.js"></script>
+</body>
+</html>
